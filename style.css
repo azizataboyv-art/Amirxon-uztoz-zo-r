@@ -1,0 +1,148 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+body{
+    background: linear-gradient(288.31deg, #30313E 65.3%, rgba(81, 81, 87, 0.96) 161.34%);
+}
+
+header{
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #67676b;
+}
+
+nav ul{
+    list-style: none;
+    align-items: center;
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+}
+nav ul li a{
+    text-decoration: none;
+    color:white;
+    font-weight: 600;
+}
+nav ul li a:hover{
+    color: cyan;
+    transition: 1.2;
+}
+.btn{
+    color: #DD2F30;
+    background-color: inherit;
+    border: 1px solid #DD2F30;
+    width: 203px;
+    height: 47px;
+    gap: 10px;
+    border-width: 1px;
+    padding: 14px;
+
+}
+section h1 {
+    color: white;
+}
+.pp{
+    color: white;
+}
+.rasm{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.btn:hover{
+    color: aquamarine;
+    background-color: blue;
+    border: none;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+.diver{
+    background-color: #D9D9D9;
+    padding: 50px;
+}
+input{
+    width: 342px;
+    height: 56px;
+    border: 1px solid blue;
+    padding: 20px;
+    margin: 10px;
+}
+.btnn{
+    width: 169px;
+    height: 56px;
+    border: none;
+    color: white;
+    background-color: #DD2F30;
+}
+.oq{
+    background-color: white;
+}
+.card{
+    width: 479px;
+    height: 253px;
+    border: 1px solid red;
+    text-align: center;
+    margin: 30px;
+    padding: 20px;
+}
+.im{
+    display: flex;
+}
+.cards{
+    display: flex;
+}
+.kotta{
+    background-color: #e5e6ed;
+}
+.yozuv{
+    display: flex;
+    align-items: center;
+}
+.btne{
+    width: 171px;
+    height: 56px;
+    color: white;
+    border: none;
+    background-color: #DD2F30;
+    box-shadow: -2px 0px 28.1px 0px #DD2F3066;
+
+}
+.oqq{
+    background-color: white;
+    margin: 30px;
+}
+.car{
+    background-color: white;
+}
+.oqe{
+    background-color: #101C48;
+    text-align: center;
+    padding: 30px;
+}
+.c{
+    width: 592px;
+    height: 336px;
+    background-color: white;
+}
+.ohiri{
+    background-color: #060B1D;
+}
+.df{
+    display: flex;  
+    align-items: center;
+    justify-content: space-between;
+}
+.ma{
+    display: flex;
+    gap: 400px;
+}
